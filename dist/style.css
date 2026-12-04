@@ -97,3 +97,10 @@ nav [aria-current=page]{color:var(--green);text-decoration:underline;text-underl
 .office-address{margin-top:28px}
 .office-address h2{font-size:1.2rem;letter-spacing:-.02em}
 .office-address address{font-style:normal;color:var(--muted);margin-top:7px}
+.brand-icon{display:block;width:42px;height:42px;border-radius:10px;flex:none}
+.contact-card{padding:20px;margin-top:18px;background:white;border:1px solid var(--line);border-radius:12px}
+.contact-card h2,#quote h2{font-size:1.4rem;letter-spacing:-.03em}
+.contact-card p,.contact-card address{margin-top:7px;color:var(--muted);font-style:normal}
+.quote-intro{margin-bottom:19px}
+#quote{align-self:start}
+@media(max-width:700px){.brand-icon{width:34px;height:34px}}
